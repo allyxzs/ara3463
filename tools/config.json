@@ -1,0 +1,33 @@
+{
+ "n": 3463,
+ "name": "Seed Starting Soil Mixer",
+ "function": "mixes soil for seed trays by volume: compost, drainage material, base soil and cost",
+ "palette": "#a3e635",
+ "layout": "orbit",
+ "port": 34630,
+ "defaults": [
+  60.0,
+  30.0,
+  20.0,
+  0.8
+ ],
+ "result": [
+  18.0,
+  12.0,
+  30.0,
+  48.0
+ ],
+ "inputs": [
+  "Total mix (litres)",
+  "Compost (%)",
+  "Drainage material (%)",
+  "Cost per litre"
+ ],
+ "outputs": [
+  "Compost (litres)",
+  "Drainage material (litres)",
+  "Base soil (litres)",
+  "Mix cost"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 106 V58 M60 62 #a3e63542 62 30 48 30 30 #a3e63548 32 58 44 60 62 M60 52 #a3e63578 52 90 38 90 20 #a3e63572 22 62 34 60 52\" fill=\"none\" stroke=\"#a3e635\" stroke-width=\"7\" stroke-linecap=\"round\"/><path d=\"M24 106 H96\" stroke=\"#a3e635\" stroke-width=\"7\" stroke-linecap=\"round\"/></svg>"
+}
